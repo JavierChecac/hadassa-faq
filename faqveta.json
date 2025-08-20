@@ -1,0 +1,59 @@
+{
+  "fallbacks": [
+        "Aún no tengo esa respuesta. Revisa el menú o pregunta de otra forma.",
+  "Lo siento, no entendí bien. ¿Podrías reformular tu pregunta?",
+  "No encontré información sobre eso, intenta con otra palabra."
+  ],
+  "items": [
+    {
+      "id": "saludo",
+      "patterns": ["hola", "buenos dias", "buenas tardes", "buenas noches"],
+      "answer": "¡Hola! Soy Tu Asistente Personal Minero. ¿En qué te puedo Ayudar?"
+    },
+    {
+      "id": "precio_app",
+      "patterns": ["precio", "cuanto cuesta", "costo", "pagar premium","Asesoria","cuanto cuesta","cuanto vale"],
+      "answer": "La versión premium cuesta S/ 9.90. Al comprarla, te llevas GRATIS la versión de escritorio enviandome una captura de pantalla a capacitacionhadassa@gmail.com "
+    },
+    {
+      "id": "tonelaje",
+      "patterns": ["calcular tonelaje", "tonelaje"],
+      "answer": "Para calcular el Tonelaje se utiliza esta formula: Tonelaje = Volumen(m³) × Peso Especifico(tn/m³).\nEjemplo: si Volumen = 50 m³ y Peso Específico = 2.5 tn/m³, entonces Tonelaje = 125 tn."
+    },
+    {
+      "id": "azimut",
+      "patterns": ["calcular Rumbo", "rumbo","que es rumbo","azimut","asimut","azimu"],
+      "answer": "En minería, el rumbo se refiere a la dirección horizontal de la labor al Igual que el Azimut ,la diferencia que el Azimut se Mide de 0° a 360° partiendo del Norte 0°\nEl Rumbo se Mide en Cuadrante Norte, Sur , Este , Oeste"
+    },
+{
+      "id": "buzamiento",
+      "patterns": ["calcular buzamiento", "buzamiento","que es busamiento","busamiento"],
+      "answer": "En minería, el Buzamiento se refiere a la Inclinacion Vertical que tiene la veta o las cajas de la labor con respecto Al Piso de la labor"
+    },
+    {
+      "id": "Veta",
+      "patterns": ["veta", "beta","que es veta"],
+      "answer": "En minería, una veta se refiere a un depósito mineralizado en forma de cuerpo tabular que se encuentra rellenando una fractura o grieta en la roca."
+    },
+{
+      "id": "Mina",
+      "patterns": ["mina", "mineria","que es mina"],
+      "answer": "una mina es una excavación o conjunto de excavaciones realizadas en la tierra para extraer minerales valiosos, como metales, piedras preciosas, sal o combustibles."
+    },
+    {
+      "id": "youtube",
+      "patterns": ["youtube", "videos", "tutoriales", "canal"],
+      "answer": "Pasa por mi canal *Capacitación Minera Hadassa* para tutoriales de Mineria , Civil 3D y blending,etc."
+    },
+    {
+      "id": "soporte",
+      "patterns": ["soporte", "contacto", "ayuda", "problema","asesor","asesoria"],
+      "answer": "Envíame detalles del problema al correo: capacitacionhadassa@gmail.com y una captura si puedes. Te respondo a la brevedad posible."
+    },
+    {
+      "id": "despedida",
+      "patterns": ["ok", "gracias", "hasta luego", "me voy","bye"," chau"],
+      "answer": "Espero verte pronto,Recuerda que estoy para Ayudarte y si Quieres Aprender Temas Nuevos de Mineria escribe a capacitacionhadassa@gmail.com y con Gusto lo Implementare "
+    }
+  ]
+}
